@@ -1,5 +1,11 @@
 # Changelog
 
+## [8.0.1] — 2026-12-24
+
+### Changed
+
+- Добавлен `@license MIT` для Greasy Fork и файл `LICENSE`.
+
 ## [8.0.0] — 2026-12-24
 
 ### Added

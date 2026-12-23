@@ -1,9 +1,10 @@
 // ==UserScript==
 // @name         Flow Unlocker — Google Flow & Labs
 // @namespace    https://github.com/maxdavinci2022/google-flow-fix
-// @version      8.0.0
+// @version      8.0.1
 // @description  Обход региональных ограничений Google Flow и Labs (форк google-flow-fix, v8)
 // @author       maxdavinci2022, based on senkatto
+// @license      MIT
 // @match        *://flow.google.com/*
 // @match        *://flow.google/*
 // @match        *://labs.google/*
@@ -22,7 +23,7 @@
   const win = typeof unsafeWindow !== 'undefined' ? unsafeWindow : window;
   const scriptVersion =
     (typeof GM_info === 'object' && GM_info && GM_info.script && GM_info.script.version) ||
-    '8.0.0';
+    '8.0.1';
   const VERSION = String(scriptVersion);
   const TAG = `[Flow Unlocker v${VERSION}]`;
 
