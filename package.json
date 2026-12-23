@@ -1,0 +1,16 @@
+{
+  "name": "google-flow-fix",
+  "version": "8.0.0",
+  "private": true,
+  "description": "Tampermonkey-скрипт для обхода клиентской проверки региона Google Flow и Google Labs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/maxdavinci2022/google-flow-fix.git"
+  },
+  "scripts": {
+    "test": "node tests/flow-unlocker-v8.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
